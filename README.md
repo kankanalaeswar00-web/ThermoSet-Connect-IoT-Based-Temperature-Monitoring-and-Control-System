@@ -339,6 +339,6 @@ Add photos of your board in `images/` and remove the comment markers below.
 
 ## 👤 Author
 
-**Venkateswara Rao Chirapu** - [@venkateswararaochirapu](https://github.com/venkateswararaochirapu)
+**Kankanala Eswar** - [@venkateswararaochirapu](https://github.com/venkateswararaochirapu)
 Major Project: *ThermoSet Connect - IoT-Based Local and Remote Temperature Monitoring and Set-Point Control*
 
