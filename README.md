@@ -313,20 +313,7 @@ ThermoSet-Connect/
 `-- README.md
 ```
 
-## 📸 Hardware Photos
 
-Add photos of your board in `images/` and remove the comment markers below.
-
-<!--
-<p align="center">
-  <img src="images/setup_photo.jpg" alt="Complete hardware setup" width="420">
-  <img src="images/lcd_photo.jpg" alt="LCD showing temperature" width="420">
-</p>
-<p align="center">
-  <img src="images/alert_photo.jpg" alt="Alert condition" width="420">
-  <img src="images/thingspeak_screenshot.png" alt="ThingSpeak dashboard" width="420">
-</p>
--->
 
 ## 🔭 Limitations & Future Work
 
